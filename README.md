@@ -5,7 +5,7 @@ The website provides details about the club, its activities, eligibility, and in
 📌 Features
 
 
-Modern UI/UX design
+
 
 
 Fully responsive layout
